@@ -1,4 +1,4 @@
-FROM debian:unstable-20261104
+FROM debian:unstable-20261123
 LABEL maintainer="richard.steinbrueck@googlemail.com"
 
 ## Configuration ##############################################################
